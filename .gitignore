@@ -37,3 +37,11 @@ Thumbs.db
 .coverage.*
 htmlcov/
 coverage.xml
+
+# Node
+node_modules/
+
+
+# Local scratch scripts
+test_gemini.py
+

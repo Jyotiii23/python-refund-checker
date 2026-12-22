@@ -1,0 +1,32 @@
+{
+  "name": "refund-checker",
+  "version": "1.0.0",
+  "description": "Chai Corner Café SOP refund checker (Python CLI) + React Ink / Gemini SOP chatbot",
+  "main": "chatbot.mjs",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "py -m doctest refund.py -v",
+    "chat": "node --env-file=.env chatbot.mjs",
+    "start": "node --env-file=.env chatbot.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jyotiii23/python-refund-checker.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Jyotiii23/python-refund-checker/issues"
+  },
+  "homepage": "https://github.com/Jyotiii23/python-refund-checker#readme",
+  "dependencies": {
+    "@google/genai": "^3.12.0",
+    "ink": "^8.0.0",
+    "ink-text-input": "^6.0.0",
+    "react": "^19.3.1"
+  }
+}
